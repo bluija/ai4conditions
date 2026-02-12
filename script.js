@@ -18,17 +18,17 @@ data saved as FirebaseID /
 // constants
 const redirectURL = "https://app.prolific.com/submissions/complete?cc=C1P1YP97"
 
-const minDots = 256;
-const maxDots = 256;
+const minDots = 64;
+const maxDots = 64;
 
 const dotSize = 8;
 const numTrial = 50;
 
-// https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40
-const clrs = {"Blue": "#1E88E5", "Yellow": "#FFC107"}
-const clrsArr = ["Blue", "Yellow"]
+// https://m1.material.io/style/color.html#color-color-palette 500
+const clrs = {"Red": "#F44336", "Blue":"#2196F3", "Yellow":"#FFEB3B", "Green":"#4CAF50", "Purple":"#9C27B0", "Orange":"#FF9800"}
+const clrsArr = ["Red", "Blue", "Yellow", "Green", "Purple", "Orange"]
 
-const studyId = "ai4conditions";
+const studyId = "ai4color6";
 const dbPath = studyId + '/participantData/' + firebaseUserId + "/";
 
 const expData = {};

@@ -29,6 +29,7 @@
     width: 300px;
     height: 300px;
     overflow: hidden;
+    /*background-color: #9E9E9E;*/
 }
 
 .slide-in {
@@ -97,22 +98,53 @@ input[type="radio"]:hover:enabled + label, input[type="radio"]:checked + label {
     background-color: black;
 }
 
+/*{"Red": "#F44336", "Blue":"#2196F3", "Yellow":"#FFEB3B", "Green":"#4CAF50", "Purple":"#9C27B0", "Orange":"#FF9800"}*/
+input[type="radio"] + label.red {
+    border-color: #F44336;
+}
+
+input[type="radio"]:hover:enabled + label.red, input[type="radio"]:checked + label.red {
+    background-color: #F44336;
+}
 
 input[type="radio"] + label.blue {
-    border-color: #1E88E5;
+    border-color: #2196F3;
 }
 
 input[type="radio"]:hover:enabled + label.blue, input[type="radio"]:checked + label.blue {
-    background-color: #1E88E5;
+    background-color: #2196F3;
 }
 
-
 input[type="radio"] + label.yellow {
-    border-color: #FFC107;
+    border-color: #FFEB3B;
 }
 
 input[type="radio"]:hover:enabled + label.yellow, input[type="radio"]:checked + label.yellow {
-    background-color: #FFC107;
+    background-color: #FFEB3B;
+}
+
+input[type="radio"] + label.green {
+    border-color: #4CAF50;
+}
+
+input[type="radio"]:hover:enabled + label.green, input[type="radio"]:checked + label.green {
+    background-color: #4CAF50;
+}
+
+input[type="radio"] + label.purple {
+    border-color: #9C27B0;
+}
+
+input[type="radio"]:hover:enabled + label.purple, input[type="radio"]:checked + label.purple {
+    background-color: #9C27B0;
+}
+
+input[type="radio"] + label.orange {
+    border-color: #FF9800;
+}
+
+input[type="radio"]:hover:enabled + label.orange, input[type="radio"]:checked + label.orange {
+    background-color: #FF9800;
 }
 
 textarea {
